@@ -1,10 +1,12 @@
 from fastapi import FastAPI
 from fastapi.responses import HTMLResponse
-from heart_generator import HeartGenerator
+# from heart_generator import 
+from flower_generator import FlowerGenerator
+
 
 app = FastAPI()
 
-generator = HeartGenerator()
+generator = FlowerGenerator()
 
 
 @app.get("/", response_class=HTMLResponse)
@@ -21,9 +23,9 @@ def root():
         </head>
         <body>
             <div class="card">
-                <h1>Obtenha 500 pontos!</h1>
+                <h1>Obtenha 120 pontos!</h1>
                 <p>E descubra a forma secreta...</p>
-                <p>Dica: <code>GET /point</code></p>
+                <p>Dica: 1 ponto por segundo em <code>GET /point</code></p>
             </div>
         </body>
     </html>
