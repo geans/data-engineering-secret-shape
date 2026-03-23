@@ -1,6 +1,5 @@
 from fastapi import FastAPI
 from fastapi.responses import HTMLResponse
-# from heart_generator import 
 from flower_generator import FlowerGenerator
 
 
