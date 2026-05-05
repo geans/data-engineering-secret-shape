@@ -9,7 +9,7 @@ generator = FlowerGenerator()
 
 
 @app.get("/", response_class=HTMLResponse)
-def root():
+async def root():
     return """
     <html>
         <head>
@@ -32,5 +32,5 @@ def root():
 
 
 @app.get("/point")
-def get_point():
-    return generator.next_point()
+async def get_point():
+    return await generator.next_point()

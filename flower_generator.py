@@ -9,7 +9,7 @@ class FlowerGenerator:
         self.petals = petals
         self.index = 0
 
-    def next_point(self):
+    async def next_point(self):
         index = int(time() % self.total_points)
         t = self.t[index]
 
